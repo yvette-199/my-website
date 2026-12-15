@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Leaf Cafe - Contact</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Green Leaf Cafe</h1>
+        <p>Fresh Coffee, Good Vibes</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <div class="page-wrapper">
+        <main>
+            <section id="contact-section">
+                <h2>Get in Touch</h2>
+                <p>Have a question or want to book our space for an event? Fill out the form below!</p>
+                
+                <form id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="name">Full Name:</label>
+                        <input type="text" id="name" name="name" required>
+                        <span class="error-message" id="nameError"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <span class="error-message" id="messageError"></span>
+                    </div>
+                    
+                    <button type="submit">Send Message</button>
+                </form>
+                <p id="successMessage" class="success-msg"></p>
+            </section>
+        </main>
+        
+        <aside>
+            <h3>Visit Us</h3>
+            <p>123 Coffee Street<br>Bean Town, CA 90210</p>
+            <h3>Call Us</h3>
+            <p>(555) 123-4567</p>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Green Leaf Cafe. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
